@@ -258,6 +258,12 @@ export const mockData = {
           "url": "https://tinypng.com",
           "description": "图片压缩工具",
           "icon": "/sitelogo/tinypng.com.ico"
+        },
+        {
+          "id": "site-1783050467851",
+          "name": "fmhy",
+          "url": "https://fmhy.net/",
+          "description": "啥都有"
         }
       ]
     },
