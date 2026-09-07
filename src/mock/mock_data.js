@@ -7,20 +7,6 @@ export const mockData = {
       "order": 0,
       "sites": [
         {
-          "id": "site-1788784051302",
-          "name": "排队取号（克茗冰室）v2",
-          "url": "https://ydthk.lejiayun.com/pos/jsp/sos/queue/sos_queue_zone_selection.jsp?shopId=08af2d85-31da-4928-a2f1-c6d79e81a2a1&shopName=%E5%85%8B%E8%8C%97%E5%86%B0%E5%AE%A4&lan=zh_CN",
-          "description": "",
-          "icon": ""
-        },
-        {
-          "id": "site-1788784079584",
-          "name": "綜合排隊取號v3",
-          "url": "https://ydthk.lejiayun.com/pos/jsp/sos/queue/sos_queue_integrated_page.jsp?shopId=08af2d85-31da-4928-a2f1-c6d79e81a2a1&shopName=%E5%85%8B%E8%8C%97%E5%86%B0%E5%AE%A4&lan=zh_CN",
-          "description": "",
-          "icon": ""
-        },
-        {
           "id": "site-1788787377456",
           "name": "APP下载",
           "url": "http://q.pengkitchen.net/ydtApp/android/3.2.1.apk",
