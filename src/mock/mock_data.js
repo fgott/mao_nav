@@ -9,7 +9,7 @@ export const mockData = {
         {
           "id": "site-1788787377456",
           "name": "APP下载",
-          "url": "http://q.pengkitchen.net/ydtApp/android/3.2.1.apk",
+          "url": "http://q.pengkitchen.net/ydtApp/android/3.3.1.apk",
           "description": "",
           "icon": ""
         }
